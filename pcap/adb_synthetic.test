@@ -926,6 +926,14 @@
     "client" : {
      "bytes" : 187
     },
+    "crypto" : {
+     "kex" : [
+      "classical"
+     ],
+     "kexOffer" : [
+      "classical"
+     ]
+    },
     "destination" : {
      "as" : {
       "full" : "AS1 Cool Beans!",
@@ -1091,6 +1099,11 @@
       "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "clientGroup" : [
+      "secp256r1",
+      "x25519"
+     ],
+     "clientGroupCnt" : 2,
      "dstSessionId" : [
       "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
      ],

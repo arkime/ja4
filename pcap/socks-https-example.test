@@ -231,6 +231,14 @@
     "client" : {
      "bytes" : 641
     },
+    "crypto" : {
+     "kex" : [
+      "classical"
+     ],
+     "kexOffer" : [
+      "classical"
+     ]
+    },
     "destination" : {
      "bytes" : 9145,
      "geo" : {
@@ -731,6 +739,14 @@
     "client" : {
      "bytes" : 657
     },
+    "crypto" : {
+     "kex" : [
+      "classical"
+     ],
+     "kexOffer" : [
+      "classical"
+     ]
+    },
     "destination" : {
      "bytes" : 9120,
      "geo" : {
@@ -1227,6 +1243,14 @@
     "certCnt" : 2,
     "client" : {
      "bytes" : 646
+    },
+    "crypto" : {
+     "kex" : [
+      "classical"
+     ],
+     "kexOffer" : [
+      "classical"
+     ]
     },
     "destination" : {
      "bytes" : 9215,
