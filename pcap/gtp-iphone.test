@@ -142,20 +142,16 @@
     ],
     "dnsCnt" : 1,
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "d333818000010001",
@@ -204,20 +200,16 @@
      "port" : 57801
     },
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "d333010000010000",
@@ -564,20 +556,16 @@
     ],
     "dnsCnt" : 1,
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "7442818000010001",
@@ -626,20 +614,16 @@
      "port" : 58364
     },
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "7442010000010000",
@@ -867,20 +851,16 @@
      "port" : 5060
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "5349502f322e3020",
@@ -989,20 +969,16 @@
     },
     "srcISNCnt" : 1,
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "5245474953544552",
@@ -1063,20 +1039,16 @@
      "port" : 5060
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "5349502f322e3020",
@@ -1187,20 +1159,16 @@
     },
     "srcISNCnt" : 1,
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "5245474953544552",
@@ -1261,20 +1229,16 @@
      "port" : 5060
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "5349502f322e3020",
@@ -1370,20 +1334,16 @@
      "port" : 5060
     },
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "5355425343524942",
@@ -1413,20 +1373,16 @@
      "port" : 5060
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "5349502f322e3020",
@@ -1589,20 +1545,16 @@
     },
     "srcISNCnt" : 1,
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "494e564954452074",
@@ -1665,20 +1617,16 @@
      "port" : 49120
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "80660000000000a0",
@@ -1812,20 +1760,16 @@
      "port" : 19956
     },
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "80e652d84bcad9ca",
@@ -1983,20 +1927,16 @@
     ],
     "dnsCnt" : 1,
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "c2b1818000010001",
@@ -2045,20 +1985,16 @@
      "port" : 60716
     },
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "c2b1010000010000",
@@ -2278,20 +2214,16 @@
      "port" : 5060
     },
     "dstOuterASN" : [
-     "---",
      "---"
     ],
     "dstOuterGEO" : [
-     "---",
      "---"
     ],
     "dstOuterIp" : [
-     "127.0.1.1",
      "127.0.1.100"
     ],
-    "dstOuterIpCnt" : 2,
+    "dstOuterIpCnt" : 1,
     "dstOuterRIR" : [
-     "",
      ""
     ],
     "dstPayload8" : "5349502f322e3020",
@@ -2401,20 +2333,16 @@
     },
     "srcISNCnt" : 1,
     "srcOuterASN" : [
-     "---",
      "---"
     ],
     "srcOuterGEO" : [
-     "---",
      "---"
     ],
     "srcOuterIp" : [
-     "127.0.1.1",
-     "127.0.1.100"
+     "127.0.1.1"
     ],
-    "srcOuterIpCnt" : 2,
+    "srcOuterIpCnt" : 1,
     "srcOuterRIR" : [
-     "",
      ""
     ],
     "srcPayload8" : "5245474953544552",
