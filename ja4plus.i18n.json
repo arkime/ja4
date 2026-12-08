@@ -1,0 +1,712 @@
+{
+  "en": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "JA4X certificate fingerprint"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "JA4X raw certificate fingerprint"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "JA4D DHCP client fingerprint"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "JA4D6 DHCPv6 client fingerprint"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "JA4H HTTP client fingerprint"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "JA4H raw HTTP client fingerprint"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "JA4N NTP fingerprint"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "JA4SSH SSH session fingerprint"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "JA4L client latency fingerprint"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "JA4L client latency delta"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "JA4LS server latency fingerprint"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "JA4LS server latency delta"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "JA4T TCP client fingerprint"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "JA4TS TCP server fingerprint"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "JA4S TLS server hello fingerprint"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "JA4S raw TLS server hello fingerprint"
+      }
+    }
+  },
+  "de": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "JA4X-Fingerabdruck des Zertifikats"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Roher JA4X-Fingerabdruck des Zertifikats"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "JA4D-Fingerabdruck des DHCP-Clients"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "JA4D6-Fingerabdruck des DHCPv6-Clients"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "JA4H-Fingerabdruck des HTTP-Clients"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "Roher JA4H-Fingerabdruck des HTTP-Clients"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "JA4N-Fingerabdruck von NTP"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "JA4SSH-Fingerabdruck der SSH-Sitzung"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "JA4L-Fingerabdruck der Client-Latenz"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "JA4L-Delta der Client-Latenz"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "JA4LS-Fingerabdruck der Server-Latenz"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "JA4LS-Delta der Server-Latenz"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "JA4T-Fingerabdruck des TCP-Clients"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "JA4TS-Fingerabdruck des TCP-Servers"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "JA4S-Fingerabdruck des TLS-Server-Hello"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "Roher JA4S-Fingerabdruck des TLS-Server-Hello"
+      }
+    }
+  },
+  "es": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "Huella JA4X del certificado"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Huella JA4X sin procesar del certificado"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "Huella JA4D del cliente DHCP"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "Huella JA4D6 del cliente DHCPv6"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "Huella JA4H del cliente HTTP"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "Huella JA4H sin procesar del cliente HTTP"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "Huella JA4N de NTP"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "Huella JA4SSH de la sesión SSH"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "Huella JA4L de latencia del cliente"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "Delta JA4L de latencia del cliente"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "Huella JA4LS de latencia del servidor"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "Delta JA4LS de latencia del servidor"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "Huella JA4T del cliente TCP"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "Huella JA4TS del servidor TCP"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "Huella JA4S del Server Hello de TLS"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "Huella JA4S sin procesar del Server Hello de TLS"
+      }
+    }
+  },
+  "et": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "Sertifikaadi JA4X sõrmejälg"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Sertifikaadi JA4X toorsõrmejälg"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "DHCP kliendi JA4D sõrmejälg"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "DHCPv6 kliendi JA4D6 sõrmejälg"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "HTTP kliendi JA4H sõrmejälg"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "HTTP kliendi JA4H toorsõrmejälg"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "NTP JA4N sõrmejälg"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "SSH seansi JA4SSH sõrmejälg"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "Kliendi latentsuse JA4L sõrmejälg"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "Kliendi latentsuse JA4L delta"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "Serveri latentsuse JA4LS sõrmejälg"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "Serveri latentsuse JA4LS delta"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "TCP kliendi JA4T sõrmejälg"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "TCP serveri JA4TS sõrmejälg"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "TLS serveri tervituse JA4S sõrmejälg"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "TLS serveri tervituse JA4S toorsõrmejälg"
+      }
+    }
+  },
+  "fr": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "Empreinte JA4X du certificat"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Empreinte JA4X brute du certificat"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "Empreinte JA4D du client DHCP"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "Empreinte JA4D6 du client DHCPv6"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "Empreinte JA4H du client HTTP"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "Empreinte JA4H brute du client HTTP"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "Empreinte JA4N NTP"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "Empreinte JA4SSH de la session SSH"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "Empreinte JA4L de latence client"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "Delta JA4L de latence client"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "Empreinte JA4LS de latence serveur"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "Delta JA4LS de latence serveur"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "Empreinte JA4T du client TCP"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "Empreinte JA4TS du serveur TCP"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "Empreinte JA4S du Server Hello TLS"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "Empreinte JA4S brute du Server Hello TLS"
+      }
+    }
+  },
+  "ja": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "証明書の JA4X フィンガープリント"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "証明書の JA4X 生フィンガープリント"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "DHCP クライアントの JA4D フィンガープリント"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "DHCPv6 クライアントの JA4D6 フィンガープリント"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "HTTP クライアントの JA4H フィンガープリント"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "HTTP クライアントの JA4H 生フィンガープリント"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "NTP の JA4N フィンガープリント"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "SSH セッションの JA4SSH フィンガープリント"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "クライアント遅延の JA4L フィンガープリント"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "クライアント遅延の JA4L デルタ"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "サーバー遅延の JA4LS フィンガープリント"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "サーバー遅延の JA4LS デルタ"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "TCP クライアントの JA4T フィンガープリント"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "TCP サーバーの JA4TS フィンガープリント"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "TLS Server Hello の JA4S フィンガープリント"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "TLS Server Hello の JA4S 生フィンガープリント"
+      }
+    }
+  },
+  "ko": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "인증서의 JA4X 핑거프린트"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "인증서의 JA4X 원시 핑거프린트"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "DHCP 클라이언트의 JA4D 핑거프린트"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "DHCPv6 클라이언트의 JA4D6 핑거프린트"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "HTTP 클라이언트의 JA4H 핑거프린트"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "HTTP 클라이언트의 JA4H 원시 핑거프린트"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "NTP의 JA4N 핑거프린트"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "SSH 세션의 JA4SSH 핑거프린트"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "클라이언트 지연 시간의 JA4L 핑거프린트"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "클라이언트 지연 시간의 JA4L 델타"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "서버 지연 시간의 JA4LS 핑거프린트"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "서버 지연 시간의 JA4LS 델타"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "TCP 클라이언트의 JA4T 핑거프린트"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "TCP 서버의 JA4TS 핑거프린트"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "TLS 서버 헬로의 JA4S 핑거프린트"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "TLS 서버 헬로의 JA4S 원시 핑거프린트"
+      }
+    }
+  },
+  "pt-BR": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "Impressão digital JA4X do certificado"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Impressão digital JA4X bruta do certificado"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "Impressão digital JA4D do cliente DHCP"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "Impressão digital JA4D6 do cliente DHCPv6"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "Impressão digital JA4H do cliente HTTP"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "Impressão digital JA4H bruta do cliente HTTP"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "Impressão digital JA4N do NTP"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "Impressão digital JA4SSH da sessão SSH"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "Impressão digital JA4L de latência do cliente"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "Delta JA4L de latência do cliente"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "Impressão digital JA4LS de latência do servidor"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "Delta JA4LS de latência do servidor"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "Impressão digital JA4T do cliente TCP"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "Impressão digital JA4TS do servidor TCP"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "Impressão digital JA4S do Server Hello TLS"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "Impressão digital JA4S bruta do Server Hello TLS"
+      }
+    }
+  },
+  "zh": {
+    "groups": {
+      "ja4n": "NTP"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4x",
+        "help": "证书的 JA4X 指纹"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "证书的 JA4X 原始指纹"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4d",
+        "help": "DHCP 客户端的 JA4D 指纹"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6",
+        "help": "DHCPv6 客户端的 JA4D6 指纹"
+      },
+      "http.ja4h": {
+        "name": "JA4h",
+        "help": "HTTP 客户端的 JA4H 指纹"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_r",
+        "help": "HTTP 客户端的 JA4H 原始指纹"
+      },
+      "ntp.ja4n": {
+        "name": "JA4n",
+        "help": "NTP 的 JA4N 指纹"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4ssh",
+        "help": "SSH 会话的 JA4SSH 指纹"
+      },
+      "tcp.ja4l": {
+        "name": "JA4l",
+        "help": "客户端延迟的 JA4L 指纹"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Delta",
+        "help": "客户端延迟的 JA4L 增量"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4ls",
+        "help": "服务器延迟的 JA4LS 指纹"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Delta",
+        "help": "服务器延迟的 JA4LS 增量"
+      },
+      "tcp.ja4t": {
+        "name": "JA4t",
+        "help": "TCP 客户端的 JA4T 指纹"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4ts",
+        "help": "TCP 服务器的 JA4TS 指纹"
+      },
+      "tls.ja4s": {
+        "name": "JA4s",
+        "help": "TLS 服务器 Hello 的 JA4S 指纹"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_r",
+        "help": "TLS 服务器 Hello 的 JA4S 原始指纹"
+      }
+    }
+  },
+  "x-pl": {
+    "groups": {
+      "ja4n": "NTPway"
+    },
+    "fields": {
+      "cert.ja4x": {
+        "name": "JA4xway",
+        "help": "JA4Xway ertificatecay ingerprintfay"
+      },
+      "cert.ja4x_r": {
+        "name": "JA4x_rway",
+        "help": "JA4Xway awray ertificatecay ingerprintfay"
+      },
+      "dhcp.ja4d": {
+        "name": "JA4dway",
+        "help": "JA4Dway DHCPway ientclay ingerprintfay"
+      },
+      "dhcp.ja4d6": {
+        "name": "JA4d6way",
+        "help": "JA4D6way DHCPv6way ientclay ingerprintfay"
+      },
+      "http.ja4h": {
+        "name": "JA4hway",
+        "help": "JA4Hway HTTPway ientclay ingerprintfay"
+      },
+      "http.ja4h_r": {
+        "name": "JA4h_rway",
+        "help": "JA4Hway awray HTTPway ientclay ingerprintfay"
+      },
+      "ntp.ja4n": {
+        "name": "JA4nway",
+        "help": "JA4Nway NTPway ingerprintfay"
+      },
+      "ssh.ja4ssh": {
+        "name": "JA4sshway",
+        "help": "JA4SSHway SSHway essionsay ingerprintfay"
+      },
+      "tcp.ja4l": {
+        "name": "JA4lway",
+        "help": "JA4Lway ientclay atencylay ingerprintfay"
+      },
+      "tcp.ja4l-delta": {
+        "name": "JA4l-Deltaway",
+        "help": "JA4Lway ientclay atencylay eltaday"
+      },
+      "tcp.ja4ls": {
+        "name": "JA4lsway",
+        "help": "JA4LSway erversay atencylay ingerprintfay"
+      },
+      "tcp.ja4ls-delta": {
+        "name": "JA4ls-Deltaway",
+        "help": "JA4LSway erversay atencylay eltaday"
+      },
+      "tcp.ja4t": {
+        "name": "JA4tway",
+        "help": "JA4Tway TCPway ientclay ingerprintfay"
+      },
+      "tcp.ja4ts": {
+        "name": "JA4tsway",
+        "help": "JA4TSway TCPway erversay ingerprintfay"
+      },
+      "tls.ja4s": {
+        "name": "JA4sway",
+        "help": "JA4Sway TLSway erversay ellohay ingerprintfay"
+      },
+      "tls.ja4s_r": {
+        "name": "JA4s_rway",
+        "help": "JA4Sway awray TLSway erversay ellohay ingerprintfay"
+      }
+    }
+  }
+}
