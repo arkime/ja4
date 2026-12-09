@@ -43860,9 +43860,10 @@
     ],
     "srcTTLCnt" : 1,
     "tags" : [
+     "mysql:starttls",
      "truncated-pcap"
     ],
-    "tagsCnt" : 1,
+    "tagsCnt" : 2,
     "tcp" : {
      "ja4l" : "25000_64_25000",
      "ja4l-delta" : "1.0",

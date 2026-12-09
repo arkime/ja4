@@ -148,6 +148,10 @@
      61
     ],
     "srcTTLCnt" : 1,
+    "tags" : [
+     "mysql:starttls"
+    ],
+    "tagsCnt" : 1,
     "tcp" : {
      "ja4ls" : "94_60_1833",
      "ja4ls-delta" : "19.4",

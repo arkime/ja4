@@ -194,9 +194,10 @@
     ],
     "srcTTLCnt" : 1,
     "tags" : [
-     "cert:self-signed"
+     "cert:self-signed",
+     "ldap:starttls"
     ],
-    "tagsCnt" : 1,
+    "tagsCnt" : 2,
     "tcp" : {
      "ja4l" : "20_64_2689011",
      "ja4l-delta" : "134450.6",
