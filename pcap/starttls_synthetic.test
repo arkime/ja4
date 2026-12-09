@@ -10494,6 +10494,567 @@
      "_index" : "tests_sessions3-23m11"
     }
    }
+  },
+  {
+   "body" : {
+    "@timestamp" : "SET",
+    "client" : {
+     "bytes" : 161
+    },
+    "destination" : {
+     "bytes" : 312,
+     "ip" : "10.43.0.2",
+     "mac" : [
+      "02:f1:00:00:00:02"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 5,
+     "port" : 389
+    },
+    "dstPayload8" : "300c02010161070a",
+    "dstTTL" : [
+     64
+    ],
+    "dstTTLCnt" : 1,
+    "ethertype" : 2048,
+    "fileId" : [],
+    "firstPacket" : 1700400480000,
+    "initRTT" : 50,
+    "ipProtocol" : 6,
+    "lastPacket" : 1700400480649,
+    "ldap" : {
+     "authtype" : [
+      "simple"
+     ],
+     "authtypeCnt" : 1,
+     "bindname" : [
+      "cn=after-delete,dc=starttls,dc=test",
+      "cn=before-abandon,dc=starttls,dc=test"
+     ],
+     "bindnameCnt" : 2,
+     "op" : [
+      "abandon",
+      "bind",
+      "bind_response",
+      "delete",
+      "delete_response",
+      "unbind"
+     ],
+     "opCnt" : 6,
+     "result" : [
+      "success"
+     ],
+     "resultCnt" : 1
+    },
+    "length" : 649,
+    "network" : {
+     "bytes" : 959,
+     "community_id" : "1:uWBQMfDOAitBRrDXicWvKg7Et0s=",
+     "packets" : 14
+    },
+    "node" : "test",
+    "packetLen" : [
+     70,
+     70,
+     70,
+     127,
+     84,
+     78,
+     104,
+     84,
+     125,
+     84,
+     77,
+     70,
+     70,
+     70
+    ],
+    "packetPos" : [
+     158827,
+     158897,
+     158967,
+     159037,
+     159164,
+     159248,
+     159326,
+     159430,
+     159514,
+     159639,
+     159723,
+     159800,
+     159870,
+     159940
+    ],
+    "packetRange" : {
+     "gte" : 1700400480000,
+     "lte" : 1700400480649
+    },
+    "protocol" : [
+     "ldap",
+     "tcp"
+    ],
+    "protocolCnt" : 2,
+    "segmentCnt" : 1,
+    "server" : {
+     "bytes" : 42
+    },
+    "source" : {
+     "bytes" : 647,
+     "ip" : "10.43.0.1",
+     "mac" : [
+      "02:f1:00:00:00:01"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 9,
+     "port" : 43049
+    },
+    "srcISNCnt" : 1,
+    "srcPayload8" : "3037020101603202",
+    "srcTTL" : [
+     64
+    ],
+    "srcTTLCnt" : 1,
+    "tcp" : {
+     "ja4l" : "25000_64_25000",
+     "ja4l-delta" : "1.0",
+     "ja4ls" : "25000_64_25000",
+     "ja4ls-delta" : "1.0",
+     "ja4t" : [
+      "8192_00_00_00"
+     ],
+     "ja4tCnt" : 1,
+     "ja4ts" : [
+      "8192_00_00_00"
+     ],
+     "ja4tsCnt" : 1
+    },
+    "tcpSynAckValidated" : true,
+    "tcpSynValidated" : true,
+    "tcpflags" : {
+     "ack" : 2,
+     "ae" : 0,
+     "cwr" : 0,
+     "dstZero" : 0,
+     "ece" : 0,
+     "fin" : 2,
+     "psh" : 8,
+     "rst" : 0,
+     "srcZero" : 0,
+     "syn" : 1,
+     "syn-ack" : 1,
+     "urg" : 0
+    },
+    "tcpseq" : {
+     "dst" : 0,
+     "src" : 4096
+    },
+    "totDataBytes" : 203
+   },
+   "header" : {
+    "index" : {
+     "_index" : "tests_sessions3-23m11"
+    }
+   }
+  },
+  {
+   "body" : {
+    "@timestamp" : "SET",
+    "client" : {
+     "bytes" : 117
+    },
+    "destination" : {
+     "bytes" : 72969,
+     "ip" : "10.43.0.2",
+     "mac" : [
+      "02:f1:00:00:00:02"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 53,
+     "port" : 389
+    },
+    "dstPayload8" : "30830111ba020101",
+    "dstTTL" : [
+     64
+    ],
+    "dstTTLCnt" : 1,
+    "ethertype" : 2048,
+    "fileId" : [],
+    "firstPacket" : 1700400490000,
+    "initRTT" : 50,
+    "ipProtocol" : 6,
+    "lastPacket" : 1700400492899,
+    "ldap" : {
+     "authtype" : [
+      "simple"
+     ],
+     "authtypeCnt" : 1,
+     "bindname" : [
+      "cn=after-big-header,dc=starttls,dc=test"
+     ],
+     "bindnameCnt" : 1,
+     "op" : [
+      "bind",
+      "bind_response",
+      "search",
+      "search_entry",
+      "search_result"
+     ],
+     "opCnt" : 5,
+     "result" : [
+      "success"
+     ],
+     "resultCnt" : 1
+    },
+    "length" : 2899,
+    "network" : {
+     "bytes" : 73410,
+     "community_id" : "1:iOh3o6kC3QrpJeWGOoCgx/EVlVc=",
+     "packets" : 59
+    },
+    "node" : "test",
+    "packetLen" : [
+     70,
+     70,
+     70,
+     128,
+     75,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     1518,
+     654,
+     129,
+     84,
+     70,
+     70,
+     70
+    ],
+    "packetPos" : [
+     160010,
+     160080,
+     160150,
+     160220,
+     160348,
+     160423,
+     161941,
+     163459,
+     164977,
+     166495,
+     168013,
+     169531,
+     171049,
+     172567,
+     174085,
+     175603,
+     177121,
+     178639,
+     180157,
+     181675,
+     183193,
+     184711,
+     186229,
+     187747,
+     189265,
+     190783,
+     192301,
+     193819,
+     195337,
+     196855,
+     198373,
+     199891,
+     201409,
+     202927,
+     204445,
+     205963,
+     207481,
+     208999,
+     210517,
+     212035,
+     213553,
+     215071,
+     216589,
+     218107,
+     219625,
+     221143,
+     222661,
+     224179,
+     225697,
+     227215,
+     228733,
+     230251,
+     231769,
+     233287,
+     233941,
+     234070,
+     234154,
+     234224,
+     234294
+    ],
+    "packetRange" : {
+     "gte" : 1700400490000,
+     "lte" : 1700400492899
+    },
+    "protocol" : [
+     "ldap",
+     "tcp"
+    ],
+    "protocolCnt" : 2,
+    "segmentCnt" : 1,
+    "server" : {
+     "bytes" : 70107
+    },
+    "source" : {
+     "bytes" : 441,
+     "ip" : "10.43.0.1",
+     "mac" : [
+      "02:f1:00:00:00:01"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 6,
+     "port" : 43050
+    },
+    "srcISNCnt" : 1,
+    "srcPayload8" : "3038020101633304",
+    "srcTTL" : [
+     64
+    ],
+    "srcTTLCnt" : 1,
+    "tcp" : {
+     "ja4l" : "25000_64_1249998",
+     "ja4l-delta" : "50.0",
+     "ja4ls" : "25000_64_25000",
+     "ja4ls-delta" : "1.0",
+     "ja4t" : [
+      "8192_00_00_00"
+     ],
+     "ja4tCnt" : 1,
+     "ja4ts" : [
+      "8192_00_00_00"
+     ],
+     "ja4tsCnt" : 1
+    },
+    "tcpSynAckValidated" : true,
+    "tcpSynValidated" : true,
+    "tcpflags" : {
+     "ack" : 2,
+     "ae" : 0,
+     "cwr" : 0,
+     "dstZero" : 0,
+     "ece" : 0,
+     "fin" : 2,
+     "psh" : 53,
+     "rst" : 0,
+     "srcZero" : 0,
+     "syn" : 1,
+     "syn-ack" : 1,
+     "urg" : 0
+    },
+    "tcpseq" : {
+     "dst" : 0,
+     "src" : 4096
+    },
+    "totDataBytes" : 70224
+   },
+   "header" : {
+    "index" : {
+     "_index" : "tests_sessions3-23m11"
+    }
+   }
+  },
+  {
+   "body" : {
+    "@timestamp" : "SET",
+    "client" : {
+     "bytes" : 169
+    },
+    "destination" : {
+     "bytes" : 268,
+     "ip" : "10.43.0.2",
+     "mac" : [
+      "02:f1:00:00:00:02"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 4,
+     "port" : 389
+    },
+    "dstPayload8" : "300c02010161070a",
+    "dstTTL" : [
+     64
+    ],
+    "dstTTLCnt" : 1,
+    "ethertype" : 2048,
+    "fileId" : [],
+    "firstPacket" : 1700400500000,
+    "initRTT" : 50,
+    "ipProtocol" : 6,
+    "lastPacket" : 1700400500500,
+    "ldap" : {
+     "authtype" : [
+      "simple"
+     ],
+     "authtypeCnt" : 1,
+     "bindname" : [
+      "cn=before-junk,dc=starttls,dc=test"
+     ],
+     "bindnameCnt" : 1,
+     "op" : [
+      "bind",
+      "bind_response",
+      "extended_response"
+     ],
+     "opCnt" : 3,
+     "result" : [
+      "success"
+     ],
+     "resultCnt" : 1
+    },
+    "length" : 500,
+    "network" : {
+     "bytes" : 815,
+     "community_id" : "1:oj93W+/G4Pp9J4ZIEV5XLvkCBFE=",
+     "packets" : 11
+    },
+    "node" : "test",
+    "packetLen" : [
+     70,
+     70,
+     70,
+     124,
+     84,
+     132,
+     123,
+     108,
+     70,
+     70,
+     70
+    ],
+    "packetPos" : [
+     234364,
+     234434,
+     234504,
+     234574,
+     234698,
+     234782,
+     234914,
+     235037,
+     235145,
+     235215,
+     235285
+    ],
+    "packetRange" : {
+     "gte" : 1700400500000,
+     "lte" : 1700400500500
+    },
+    "protocol" : [
+     "ldap",
+     "tcp"
+    ],
+    "protocolCnt" : 2,
+    "segmentCnt" : 1,
+    "server" : {
+     "bytes" : 52
+    },
+    "source" : {
+     "bytes" : 547,
+     "ip" : "10.43.0.1",
+     "mac" : [
+      "02:f1:00:00:00:01"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 7,
+     "port" : 43051
+    },
+    "srcISNCnt" : 1,
+    "srcPayload8" : "3034020101602f02",
+    "srcTTL" : [
+     64
+    ],
+    "srcTTLCnt" : 1,
+    "tcp" : {
+     "ja4l" : "25000_64_25000",
+     "ja4l-delta" : "1.0",
+     "ja4ls" : "25000_64_25000",
+     "ja4ls-delta" : "1.0",
+     "ja4t" : [
+      "8192_00_00_00"
+     ],
+     "ja4tCnt" : 1,
+     "ja4ts" : [
+      "8192_00_00_00"
+     ],
+     "ja4tsCnt" : 1
+    },
+    "tcpSynAckValidated" : true,
+    "tcpSynValidated" : true,
+    "tcpflags" : {
+     "ack" : 2,
+     "ae" : 0,
+     "cwr" : 0,
+     "dstZero" : 0,
+     "ece" : 0,
+     "fin" : 2,
+     "psh" : 5,
+     "rst" : 0,
+     "srcZero" : 0,
+     "syn" : 1,
+     "syn-ack" : 1,
+     "urg" : 0
+    },
+    "tcpseq" : {
+     "dst" : 0,
+     "src" : 4096
+    },
+    "totDataBytes" : 221
+   },
+   "header" : {
+    "index" : {
+     "_index" : "tests_sessions3-23m11"
+    }
+   }
   }
  ]
 }
