@@ -1027,6 +1027,10 @@
      128
     ],
     "srcTTLCnt" : 1,
+    "tags" : [
+     "modbus:bad-header"
+    ],
+    "tagsCnt" : 1,
     "tcp" : {
      "ja4t" : [
       "64240_2-1-1-4_1460_00"
