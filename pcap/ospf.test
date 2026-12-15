@@ -1932,6 +1932,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "bgp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 38

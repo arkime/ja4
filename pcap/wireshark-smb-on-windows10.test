@@ -74,6 +74,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 908
@@ -280,6 +283,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1177
@@ -475,6 +482,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1388
@@ -674,6 +685,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 936
@@ -873,6 +888,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 936
@@ -1072,6 +1091,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 936
@@ -1275,6 +1298,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1388
@@ -1555,6 +1582,11 @@
      "tcp"
     ],
     "protocolCnt" : 5,
+    "protocolConfirmed" : [
+     "dcerpc",
+     "ntlm",
+     "smb"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 3192

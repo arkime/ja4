@@ -88,6 +88,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1663
@@ -295,6 +298,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1760
@@ -497,6 +503,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 127
@@ -697,6 +706,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 54
@@ -873,6 +885,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "quic"
+    ],
     "quic" : {
      "version" : [
       "1"
@@ -1045,6 +1060,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "quic"
+    ],
     "quic" : {
      "version" : [
       "1"
@@ -1219,6 +1237,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 334
@@ -1417,6 +1438,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 160
@@ -1532,6 +1556,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 888
@@ -1643,6 +1670,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1248
@@ -1845,6 +1875,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 143
@@ -2045,6 +2078,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1215
@@ -2253,6 +2289,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1314
@@ -2452,6 +2491,9 @@
      "tlsrulestest"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 93
@@ -2642,6 +2684,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "quic"
+    ],
     "quic" : {
      "version" : [
       "2"
@@ -2808,6 +2853,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "quic"
+    ],
     "quic" : {
      "version" : [
       "1"
@@ -2981,6 +3029,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 333
@@ -3166,6 +3217,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 22
@@ -3343,6 +3397,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 168
@@ -3459,6 +3516,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1696
@@ -3570,6 +3630,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 184
@@ -3686,6 +3749,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 224
@@ -3806,6 +3872,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "isakmp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 208
@@ -4062,6 +4131,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 334
@@ -4253,6 +4325,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 482

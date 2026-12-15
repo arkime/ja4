@@ -527,6 +527,9 @@
      "udp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "mdns"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 0
@@ -834,6 +837,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 2259

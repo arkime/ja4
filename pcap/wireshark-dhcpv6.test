@@ -159,6 +159,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dhcpv6"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 85
@@ -439,6 +442,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dhcpv6"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 85
@@ -538,6 +544,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dhcpv6"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 63

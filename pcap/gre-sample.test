@@ -225,8 +225,8 @@
      ],
      "extensionsCnt" : 1,
      "ja4n" : [
-      "c4-0-1-6-17-02_1111_ipv4_64",
-      "s4-0-1-6-18-22_1111_ipv4_64"
+      "c4-0-1-6-17-02_1111_addr_64",
+      "s4-0-1-6-18-22_1111_addr_64"
      ],
      "ja4nCnt" : 2,
      "mode" : [
@@ -310,6 +310,9 @@
      "udp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 48
@@ -493,6 +496,9 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ssh"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1671
@@ -847,8 +853,8 @@
      ],
      "extensionsCnt" : 1,
      "ja4n" : [
-      "c4-0-1-6-17-02_1111_ipv4_64",
-      "s4-0-1-6-17-22_1111_ipv4_64"
+      "c4-0-1-6-17-02_1111_addr_64",
+      "s4-0-1-6-17-22_1111_addr_64"
      ],
      "ja4nCnt" : 2,
      "mode" : [
@@ -931,6 +937,9 @@
      "udp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 48
@@ -1065,8 +1074,8 @@
      ],
      "extensionsCnt" : 1,
      "ja4n" : [
-      "c4-0-1-6-17-02_1111_ipv4_64",
-      "s4-0-1-6-11-22_1111_ipv4_64"
+      "c4-0-1-6-17-02_1111_addr_64",
+      "s4-0-1-6-11-22_1111_addr_64"
      ],
      "ja4nCnt" : 2,
      "mode" : [
@@ -1150,6 +1159,9 @@
      "udp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ntp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 48

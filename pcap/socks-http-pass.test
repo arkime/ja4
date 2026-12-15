@@ -224,6 +224,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "socks"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 4
@@ -513,6 +516,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "http",
+     "socks"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1605

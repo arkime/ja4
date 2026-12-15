@@ -337,6 +337,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "imap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 20769
@@ -613,6 +616,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dcerpc"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 432
@@ -858,6 +864,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dcerpc"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 128

@@ -98,6 +98,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dtls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 934
@@ -612,6 +615,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "dns"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 913

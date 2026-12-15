@@ -112,6 +112,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 608
@@ -287,6 +290,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 236
@@ -440,6 +446,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 144
@@ -1305,6 +1314,9 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "rpc"
+    ],
     "rpc" : {
      "program" : [
       100003
@@ -1563,6 +1575,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 65656
@@ -1892,6 +1907,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 340
@@ -2104,6 +2122,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 15056
@@ -2286,6 +2307,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "iscsi"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 8500

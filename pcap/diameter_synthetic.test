@@ -83,6 +83,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "diameter"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 80
@@ -254,6 +257,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "diameter"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 116
@@ -430,6 +436,9 @@
      "sctp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "diameter"
+    ],
     "sctp" : {
      "protoId" : [
       46
@@ -560,6 +569,9 @@
      "sctp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "diameter"
+    ],
     "sctp" : {
      "protoId" : [
       46

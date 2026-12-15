@@ -101,6 +101,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "cotp",
+     "s7comm"
+    ],
     "s7comm" : {
      "func" : [
       "240",
@@ -296,6 +300,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "cotp",
+     "s7comm"
+    ],
     "s7comm" : {
      "errorClass" : [
       129
@@ -489,6 +497,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "cotp",
+     "s7comm-plus"
+    ],
     "s7comm" : {
      "opcode" : [
       "49",
@@ -661,6 +673,10 @@
      "tcp"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "cotp",
+     "s7comm"
+    ],
     "s7comm" : {
      "func" : [
       "0",

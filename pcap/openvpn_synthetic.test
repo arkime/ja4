@@ -109,6 +109,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "openvpn"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 859
@@ -292,6 +295,9 @@
      "udp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "openvpn"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 915
@@ -482,6 +488,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "openvpn"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 943
@@ -707,6 +716,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "openvpn"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 1007

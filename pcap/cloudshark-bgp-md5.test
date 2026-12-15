@@ -87,6 +87,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "bgp"
+    ],
     "rootId" : "SET",
     "segmentCnt" : 1,
     "server" : {
@@ -215,6 +218,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "bgp"
+    ],
     "rootId" : "SET",
     "segmentCnt" : 2,
     "server" : {

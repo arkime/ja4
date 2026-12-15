@@ -2206,6 +2206,9 @@
      "vxlan"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 27
@@ -2405,6 +2408,9 @@
      "vxlan"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 27
@@ -2835,6 +2841,9 @@
      "tcp"
     ],
     "protocolCnt" : 4,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 77
@@ -3014,6 +3023,9 @@
      "udp"
     ],
     "protocolCnt" : 4,
+    "protocolConfirmed" : [
+     "dns"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 48

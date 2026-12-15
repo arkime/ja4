@@ -316,6 +316,9 @@
      "sctp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "sctp" : {
      "protoId" : [
       0
@@ -633,6 +636,9 @@
      "sctp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "http"
+    ],
     "sctp" : {
      "protoId" : [
       0

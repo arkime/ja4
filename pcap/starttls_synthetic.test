@@ -136,6 +136,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "imap",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 756
@@ -329,6 +333,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "imap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 141
@@ -531,6 +538,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "pop3",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 672
@@ -717,6 +728,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "pop3"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 68
@@ -920,6 +934,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "postgresql",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 567
@@ -1106,6 +1124,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "postgresql"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 10
@@ -1305,6 +1326,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "mysql",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 653
@@ -1488,6 +1513,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "mysql"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 98
@@ -1685,6 +1713,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ldap",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 604
@@ -1887,6 +1919,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ldap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 28
@@ -2091,6 +2126,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "smtp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 686
@@ -2300,6 +2339,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "smtp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 132
@@ -2517,6 +2559,9 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 590
@@ -2784,6 +2829,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ftp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 637
@@ -2990,6 +3039,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ftp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 100
@@ -3190,6 +3242,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "rdp",
+     "tls"
+    ],
     "rdp" : {
      "requestedProtocols" : [
       "nla",
@@ -3382,6 +3438,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "rdp"
+    ],
     "rdp" : {
      "requestedProtocols" : [
       "rdp"
@@ -3590,6 +3649,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 689
@@ -3787,6 +3850,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "irc"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 122
@@ -3989,6 +4055,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "nntp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 723
@@ -4172,6 +4242,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "nntp"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 131
@@ -4372,6 +4445,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "jabber",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 851
@@ -4553,6 +4630,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "jabber"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 285
@@ -4746,6 +4826,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tds",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 608
@@ -4934,6 +5018,9 @@
      "tds"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "tds"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 26
@@ -5168,6 +5255,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "diameter",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 718
@@ -5376,6 +5467,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "diameter"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 236
@@ -5576,6 +5670,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "imap",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 742
@@ -5773,6 +5871,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "imap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 163
@@ -5969,6 +6070,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "pop3",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 678
@@ -6224,6 +6329,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "smtp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 686
@@ -6495,6 +6604,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ftp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 679
@@ -6741,6 +6854,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "nntp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 723
@@ -7009,6 +7126,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "diameter",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 718
@@ -7248,6 +7369,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "jabber",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 310
@@ -7471,6 +7596,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 642
@@ -7664,6 +7793,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "irc"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 94
@@ -7859,6 +7991,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tds",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 626
@@ -8111,6 +8247,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "tds",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 616
@@ -8363,6 +8503,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 280
@@ -8590,6 +8734,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "imap",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 667
@@ -8836,6 +8984,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 704
@@ -9086,6 +9238,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 737
@@ -9334,6 +9490,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "irc",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 676
@@ -9582,6 +9742,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "pop3",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 650
@@ -9841,6 +10005,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "smtp",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 722
@@ -10049,6 +10217,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ldap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 66
@@ -10381,6 +10552,10 @@
      "tls"
     ],
     "protocolCnt" : 3,
+    "protocolConfirmed" : [
+     "ldap",
+     "tls"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 76430
@@ -10594,6 +10769,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ldap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 42
@@ -10843,6 +11021,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ldap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 70107
@@ -10994,6 +11175,9 @@
      "tcp"
     ],
     "protocolCnt" : 2,
+    "protocolConfirmed" : [
+     "ldap"
+    ],
     "segmentCnt" : 1,
     "server" : {
      "bytes" : 52
