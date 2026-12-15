@@ -1660,7 +1660,10 @@ LOCAL int ja4plus_dhcpv6_udp_parser(ArkimeSession_t *session, void *UNUSED(uw), 
  *
  * stratum is a code, 0 when the packet has no stratum and 1 for any real one
  *
- * ex: c4-0-1-10-25-22_1111_ipv4_1024
+ * refid is 0000 when unset, addr for stratum 2+, else the 4 alphanumeric chars
+ * or data
+ *
+ * ex: c4-0-1-10-25-22_1111_addr_1024
  */
 #define JA4PLUS_NTP_EPOCH 2208988800LL
 #define JA4PLUS_NTP_RECENT (30LL * 24 * 3600)
@@ -1742,38 +1745,35 @@ LOCAL char ja4plus_ntp_ts_code(uint64_t ts, int64_t now)
     return (diff <= JA4PLUS_NTP_RECENT) ? '1' : '2';
 }
 /******************************************************************************/
-/* Like wireshark packet-ntp.c, the meaning comes from stratum alone and never
- * from the bytes, but unlike wireshark the name isn't checked against the
- * known kiss-o'-death/clock lists, it is just passed through
+/* Always 4 chars. Like wireshark packet-ntp.c, the meaning comes from stratum
+ * alone and never from the bytes, but unlike wireshark the name isn't checked
+ * against the known kiss-o'-death/clock lists, it is just passed through
  */
-LOCAL void ja4plus_ntp_refid(const ArkimeSession_t *session, const uint8_t *refId, uint8_t stratum, char out[5])
+LOCAL void ja4plus_ntp_refid(const uint8_t *refId, uint8_t stratum, char out[5])
 {
-    // 0 is a kiss-o'-death code, 1 a reference clock name, anything else an
-    // address. A literal IPv4 address and the first 4 bytes of the md5 of an
-    // IPv6 address are indistinguishable, so go by the session's own family
-    if (stratum > 1) {
-        memcpy(out, ARKIME_SESSION_IS_v6(session) ? "ipv6" : "ipv4", 5);
+    if (memcmp(refId, "\0\0\0\0", 4) == 0) {
+        memcpy(out, "0000", 5);
         return;
     }
 
-    int printable = 0, nulls = 0;
-    for (int i = 0; i < 4; i++) {
-        if (isprint(refId[i]))
-            printable++;
-        else if (refId[i] == 0)
-            nulls++;
+    // 0 is a kiss-o'-death code, 1 a reference clock name, anything else an
+    // address. A literal IPv4 address and the first 4 bytes of the md5 of an
+    // IPv6 address are indistinguishable, so both are addr
+    if (stratum > 1) {
+        memcpy(out, "addr", 5);
+        return;
     }
 
-    if (printable == 4) {
-        memcpy(out, refId, 4);
-    } else if (printable == 3 && nulls == 1) {
-        for (int i = 0; i < 4; i++) {
-            out[i] = refId[i] ? refId[i] : '0';
+    // Only A-Za-z0-9, with every null written as 0, so GPS\0 is GPS0
+    for (int i = 0; i < 4; i++) {
+        if (refId[i] == 0) {
+            out[i] = '0';
+        } else if (isascii(refId[i]) && isalnum(refId[i])) {
+            out[i] = refId[i];
+        } else {
+            memcpy(out, "data", 5);
+            return;
         }
-    } else {
-        // Always 4 printable chars, so an all zero refid lands here as 0000
-        memcpy(out, arkime_char_to_hexstr[refId[0]], 2);
-        memcpy(out + 2, arkime_char_to_hexstr[refId[1]], 2);
     }
     out[4] = 0;
 }
@@ -1811,7 +1811,7 @@ LOCAL int ja4plus_ntp_parser(ArkimeSession_t *session, void UNUSED(*uw), const u
         return 0;
 
     char refIdStr[5];
-    ja4plus_ntp_refid(session, refId, stratum, refIdStr);
+    ja4plus_ntp_refid(refId, stratum, refIdStr);
 
     const int64_t now = session->firstPacket.tv_sec;
 
