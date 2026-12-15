@@ -2009,23 +2009,15 @@ LOCAL int ja4plus_ntp_parser(ArkimeSession_t *session, void UNUSED(*uw), const u
     return 0;
 }
 /******************************************************************************/
-/* Same checks as parsers/ntp.c, kept separate so ja4n doesn't depend on the
- * ntp parser being enabled
+/* Like the FoxIO reference, every payload of 48+ bytes on a udp port 123
+ * session is fingerprinted, whatever its version, mode or stratum, so odd or
+ * fake ntp gets an odd fingerprint instead of none. Classifiers only see the
+ * first payload in each direction, so nothing is checked here, the parser
+ * skips the short payloads. Kept separate from parsers/ntp.c so ja4n doesn't
+ * depend on the ntp parser being enabled.
  */
-LOCAL void ja4plus_ntp_classify(ArkimeSession_t *session, const uint8_t *data, int len, int UNUSED(which), void UNUSED(*uw))
+LOCAL void ja4plus_ntp_classify(ArkimeSession_t *session, const uint8_t UNUSED(*data), int UNUSED(len), int UNUSED(which), void UNUSED(*uw))
 {
-    if (len < 48)
-        return;
-
-    if (data[1] > 16)  // stratum
-        return;
-
-    const uint8_t version = (data[0] >> 3) & 0x07;
-    const uint8_t mode = data[0] & 0x07;
-
-    if (version < 1 || version > 4 || mode == 0)
-        return;
-
     // Called once per direction, and twice more when both ports are 123, but
     // arkime_parsers_register2 drops the duplicates
     arkime_parsers_register(session, ja4plus_ntp_parser, 0, 0);
