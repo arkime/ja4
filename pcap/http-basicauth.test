@@ -164,6 +164,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Not Modified"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       304
      ],

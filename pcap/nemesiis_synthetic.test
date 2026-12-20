@@ -90,6 +90,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "OK"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       200
      ],
@@ -296,6 +300,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Internal Server Error"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       500
      ],
@@ -520,6 +528,11 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Not Found",
+      "OK"
+     ],
+     "statusMsgCnt" : 2,
      "statuscode" : [
       200,
       404
@@ -772,6 +785,11 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Not Found",
+      "OK"
+     ],
+     "statusMsgCnt" : 2,
      "statuscode" : [
       200,
       404
@@ -1007,6 +1025,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Internal Server Error"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       500
      ],

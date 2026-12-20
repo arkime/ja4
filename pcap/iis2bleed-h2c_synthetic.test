@@ -412,6 +412,10 @@
       "3b6fc943870218e4cae1af8848f9f5305250214104baf8d121ebb8a3c5333914"
      ],
      "sha256Cnt" : 2,
+     "statusMsg" : [
+      "Partial Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       206
      ],
@@ -1217,6 +1221,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Partial Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       206
      ],
@@ -1945,6 +1953,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Not Found"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       404
      ],
@@ -2152,6 +2164,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "OK"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       200
      ],
@@ -2347,6 +2363,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "Not Found"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       404
      ],

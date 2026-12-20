@@ -811,6 +811,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -997,6 +1001,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -1178,6 +1186,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -1356,6 +1368,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -1551,6 +1567,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -1730,6 +1750,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -1908,6 +1932,10 @@
       "1.1"
      ],
      "serverVersionCnt" : 1,
+     "statusMsg" : [
+      "No Content"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       204
      ],
@@ -2120,6 +2148,10 @@
       "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
      ],
      "sha256Cnt" : 1,
+     "statusMsg" : [
+      "OK"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       200
      ],
@@ -2313,6 +2345,10 @@
       "2689367b205c16ce32ed4200942b8b8b1e262dfc70d9bc9fbc77c49699a4f1df"
      ],
      "sha256Cnt" : 1,
+     "statusMsg" : [
+      "OK"
+     ],
+     "statusMsgCnt" : 1,
      "statuscode" : [
       200
      ],
