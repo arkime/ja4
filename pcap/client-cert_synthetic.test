@@ -2136,19 +2136,21 @@
        "google.com",
        "googlecommerce.com",
        "urchin.com",
-       "youtu.be"
+       "youtu.be",
+       "youtube.com",
+       "youtubeeducation.com"
       ],
-      "altCnt" : 47,
+      "altCnt" : 49,
       "exponent" : 65537,
-      "hash" : "94:3d:e5:76:ce:62:c1:4d:d6:4b:8a:31:8a:62:dd:5f:1b:9c:c1:ec",
+      "hash" : "0e:a3:27:7c:eb:7f:b2:8c:2b:5d:7d:d7:6b:e9:ba:1a:ec:0d:ff:91",
       "issuerCN" : [
        "google internet authority g2"
       ],
       "issuerON" : [
        "Google Inc"
       ],
-      "ja4x" : "a373a9f83c6b_2bab15409345_1f1a5d2d1770",
-      "ja4x_r" : "550406,55040a,550403_550406,550408,550407,55040a,550403_551d25,551d11,551d0e,551d13",
+      "ja4x" : "a373a9f83c6b_2bab15409345_29378ef12ee8",
+      "ja4x_r" : "550406,55040a,550403_550406,550408,550407,55040a,550403_551d25,551d11,2b06010505070101,551d0e,551d13,551d23,551d20,551d1f",
       "keyLength" : 2048,
       "notAfter" : 1419292800000,
       "notBefore" : 1411553285000,
@@ -2156,7 +2158,7 @@
       "remainingDays" : 0,
       "remainingSeconds" : 0,
       "serial" : "7a5b0bd895632f87",
-      "sha256" : "4965693661b9d4d50aa31da6ca3cfe39477d9876cf63471f7a03abb08c474f30",
+      "sha256" : "821256697c48a076a3c98f057453a6504ebfb7cfa6b2c6bb46fe85ec760043f1",
       "signatureAlgorithm" : "sha1WithRSAEncryption",
       "subjectCN" : [
        "*.google.com"
@@ -2243,10 +2245,9 @@
     ],
     "srcTTLCnt" : 1,
     "tags" : [
-     "bad-altname",
      "cert:self-signed"
     ],
-    "tagsCnt" : 2,
+    "tagsCnt" : 1,
     "tls" : {
      "ja4" : [
       "dd2i020000_08dfa304a768_000000000000"
