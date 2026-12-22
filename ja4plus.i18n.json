@@ -12,6 +12,14 @@
         "name": "JA4x_r",
         "help": "JA4X raw certificate fingerprint"
       },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "JA4X client certificate fingerprint"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "JA4X raw client certificate fingerprint"
+      },
       "dhcp.ja4d": {
         "name": "JA4d",
         "help": "JA4D DHCP client fingerprint"
@@ -82,6 +90,14 @@
       "cert.ja4x_r": {
         "name": "JA4x_r",
         "help": "Roher JA4X-Fingerabdruck des Zertifikats"
+      },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "JA4X-Fingerabdruck des Client-Zertifikats"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Roher JA4X-Fingerabdruck des Client-Zertifikats"
       },
       "dhcp.ja4d": {
         "name": "JA4d",
@@ -154,6 +170,14 @@
         "name": "JA4x_r",
         "help": "Huella JA4X sin procesar del certificado"
       },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "Huella JA4X del certificado del cliente"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Huella JA4X sin procesar del certificado del cliente"
+      },
       "dhcp.ja4d": {
         "name": "JA4d",
         "help": "Huella JA4D del cliente DHCP"
@@ -224,6 +248,14 @@
       "cert.ja4x_r": {
         "name": "JA4x_r",
         "help": "Sertifikaadi JA4X toorsõrmejälg"
+      },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "Kliendi sertifikaadi JA4X sõrmejälg"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Kliendi sertifikaadi JA4X toorsõrmejälg"
       },
       "dhcp.ja4d": {
         "name": "JA4d",
@@ -296,6 +328,14 @@
         "name": "JA4x_r",
         "help": "Empreinte JA4X brute du certificat"
       },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "Empreinte JA4X du certificat client"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Empreinte JA4X brute du certificat client"
+      },
       "dhcp.ja4d": {
         "name": "JA4d",
         "help": "Empreinte JA4D du client DHCP"
@@ -366,6 +406,14 @@
       "cert.ja4x_r": {
         "name": "JA4x_r",
         "help": "証明書の JA4X 生フィンガープリント"
+      },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "クライアント証明書の JA4X フィンガープリント"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "クライアント証明書の JA4X 生フィンガープリント"
       },
       "dhcp.ja4d": {
         "name": "JA4d",
@@ -438,6 +486,14 @@
         "name": "JA4x_r",
         "help": "인증서의 JA4X 원시 핑거프린트"
       },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "클라이언트 인증서의 JA4X 핑거프린트"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "클라이언트 인증서의 JA4X 원시 핑거프린트"
+      },
       "dhcp.ja4d": {
         "name": "JA4d",
         "help": "DHCP 클라이언트의 JA4D 핑거프린트"
@@ -508,6 +564,14 @@
       "cert.ja4x_r": {
         "name": "JA4x_r",
         "help": "Impressão digital JA4X bruta do certificado"
+      },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "Impressão digital JA4X do certificado do cliente"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "Impressão digital JA4X bruta do certificado do cliente"
       },
       "dhcp.ja4d": {
         "name": "JA4d",
@@ -580,6 +644,14 @@
         "name": "JA4x_r",
         "help": "证书的 JA4X 原始指纹"
       },
+      "clientcert.ja4x": {
+        "name": "JA4x",
+        "help": "客户端证书的 JA4X 指纹"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_r",
+        "help": "客户端证书的 JA4X 原始指纹"
+      },
       "dhcp.ja4d": {
         "name": "JA4d",
         "help": "DHCP 客户端的 JA4D 指纹"
@@ -650,6 +722,14 @@
       "cert.ja4x_r": {
         "name": "JA4x_rway",
         "help": "JA4Xway awray ertificatecay ingerprintfay"
+      },
+      "clientcert.ja4x": {
+        "name": "JA4xway",
+        "help": "JA4Xway ientclay ertificatecay ingerprintfay"
+      },
+      "clientcert.ja4x_r": {
+        "name": "JA4x_rway",
+        "help": "JA4Xway awray ientclay ertificatecay ingerprintfay"
       },
       "dhcp.ja4d": {
         "name": "JA4dway",

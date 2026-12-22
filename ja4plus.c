@@ -1542,6 +1542,16 @@ LOCAL void *ja4plus_getcb_ja4x_r(const ArkimeSession_t *session, int UNUSED(pos)
 #endif
 }
 /******************************************************************************/
+LOCAL void *ja4plus_getcb_client_ja4x(const ArkimeSession_t *session, int UNUSED(pos))
+{
+    return arkime_field_certsinfo_get_extra_client(session, "ja4x");
+}
+/******************************************************************************/
+LOCAL void *ja4plus_getcb_client_ja4x_r(const ArkimeSession_t *session, int UNUSED(pos))
+{
+    return arkime_field_certsinfo_get_extra_client(session, "ja4x_r");
+}
+/******************************************************************************/
 LOCAL int ja4plus_dhcp_udp_parser(ArkimeSession_t *session, void *UNUSED(uw), const uint8_t *data, int len)
 {
     static const char *messageType[] = {
@@ -2101,6 +2111,22 @@ void arkime_plugin_init()
                         (char *)NULL);
 
     arkime_field_by_exp_add_internal("cert.ja4x_r", ARKIME_FIELD_TYPE_STR_ARRAY, ja4plus_getcb_ja4x_r, NULL);
+
+    arkime_field_define("clientcert", "termfield",
+                        "clientcert.ja4x", "Client JA4x", "clientCert.ja4x",
+                        "Client certificate JA4x",
+                        0, ARKIME_FIELD_FLAG_FAKE,
+                        (char *)NULL);
+
+    arkime_field_by_exp_add_internal("clientcert.ja4x", ARKIME_FIELD_TYPE_STR_ARRAY, ja4plus_getcb_client_ja4x, NULL);
+
+    arkime_field_define("clientcert", "termfield",
+                        "clientcert.ja4x_r", "Client JA4x_r", "clientCert.ja4x_r",
+                        "Client certificate JA4x_r",
+                        0, ARKIME_FIELD_FLAG_FAKE,
+                        (char *)NULL);
+
+    arkime_field_by_exp_add_internal("clientcert.ja4x_r", ARKIME_FIELD_TYPE_STR_ARRAY, ja4plus_getcb_client_ja4x_r, NULL);
 
     ja4sshField = arkime_field_define("ssh", "lotermfield",
                                       "ssh.ja4ssh", "JA4ssh", "ssh.ja4ssh",
