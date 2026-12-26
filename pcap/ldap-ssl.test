@@ -10,6 +10,7 @@
       "issuerCN" : [
        "ldap ssl test"
       ],
+      "issuerDN" : "CN=LDAP SSL test",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -24,6 +25,7 @@
       "subjectCN" : [
        "ldap ssl test"
       ],
+      "subjectDN" : "CN=LDAP SSL test",
       "validDays" : 3650,
       "validSeconds" : 315360000,
       "version" : 3
@@ -243,6 +245,9 @@
      "cipherCnt" : 1,
      "dstSessionId" : [
       "3bacce112097291bccb0e59d56f92396277a9ae4a1b59a9610db211f878bd0fd"
+     ],
+     "handshake" : [
+      "full"
      ],
      "ja3" : [
       "3f8b7a5c41878630f67e660533be80fc"

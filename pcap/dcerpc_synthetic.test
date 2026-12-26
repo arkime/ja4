@@ -21,6 +21,10 @@
       "request"
      ],
      "msgTypeCnt" : 3,
+     "operation" : [
+      "DRSGetNCChanges"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       3
      ],
@@ -194,6 +198,10 @@
       "request"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "SamrLookupDomainInSamServer"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       5
      ],
@@ -647,6 +655,10 @@
       "shutdown"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "NetrServerGetInfo"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       21
      ],
@@ -805,6 +817,10 @@
       "request"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "NetrJobAdd"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       0
      ],
@@ -963,6 +979,10 @@
       "request"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "OpenLocalMachine"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       2
      ],
@@ -1121,6 +1141,10 @@
       "response"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "EfsRpcQueryRecoveryAgents"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       7
      ],
@@ -1279,6 +1303,10 @@
       "response"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "EfsRpcRemoveUsersFromFile"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       8
      ],
@@ -1437,6 +1465,10 @@
       "response"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "LsarClearAuditLog"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       9
      ],
@@ -1595,6 +1627,10 @@
       "response"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "NetrUseDel"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       10
      ],
@@ -2069,6 +2105,10 @@
       "response"
      ],
      "msgTypeCnt" : 4,
+     "operation" : [
+      "SchRpcDelete"
+     ],
+     "operationCnt" : 1,
      "opnum" : [
       13
      ],
@@ -2390,7 +2430,7 @@
      ],
      "opnumCnt" : 1,
      "uuid" : [
-      "00000134-0000-0000-c000-000000000046"
+      "00000143-0000-0000-c000-000000000046"
      ],
      "uuidCnt" : 1,
      "version" : [

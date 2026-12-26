@@ -10,6 +10,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -24,6 +25,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -40,6 +42,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -57,6 +60,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -224,6 +228,9 @@
      "cipherCnt" : 1,
      "dstSessionId" : [
       "d8085c19d95282c3729bf84782c55e9464780f2721648365a55ad6be14ede710"
+     ],
+     "handshake" : [
+      "full"
      ],
      "ja3" : [
       "03e697d7655911e630ee3ee8e2a02ba4"

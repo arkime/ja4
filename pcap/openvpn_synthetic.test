@@ -10,6 +10,7 @@
       "issuerCN" : [
        "arkime.test"
       ],
+      "issuerDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "issuerON" : [
        "Arkime"
       ],
@@ -30,6 +31,7 @@
       "subjectCN" : [
        "arkime.test"
       ],
+      "subjectDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "subjectON" : [
        "Arkime"
       ],
@@ -197,6 +199,7 @@
       "issuerCN" : [
        "arkime.test"
       ],
+      "issuerDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "issuerON" : [
        "Arkime"
       ],
@@ -217,6 +220,7 @@
       "subjectCN" : [
        "arkime.test"
       ],
+      "subjectDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "subjectON" : [
        "Arkime"
       ],
@@ -382,6 +386,7 @@
       "issuerCN" : [
        "arkime.test"
       ],
+      "issuerDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "issuerON" : [
        "Arkime"
       ],
@@ -402,6 +407,7 @@
       "subjectCN" : [
        "arkime.test"
       ],
+      "subjectDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "subjectON" : [
        "Arkime"
       ],
@@ -611,6 +617,7 @@
       "issuerCN" : [
        "arkime.test"
       ],
+      "issuerDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "issuerON" : [
        "Arkime"
       ],
@@ -631,6 +638,7 @@
       "subjectCN" : [
        "arkime.test"
       ],
+      "subjectDN" : "OU=Test,O=Arkime,CN=arkime.test",
       "subjectON" : [
        "Arkime"
       ],

@@ -10,6 +10,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -24,6 +25,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -40,6 +42,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -57,6 +60,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -179,6 +183,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -193,6 +198,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -209,6 +215,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -226,6 +233,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -352,6 +360,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -366,6 +375,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -382,6 +392,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -399,6 +410,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -511,6 +523,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -525,6 +538,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -541,6 +555,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -558,6 +573,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -704,6 +720,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3" : [
       "1d5b2c24c9fb46b333b668810869e7fb"
      ],
@@ -759,6 +778,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -773,6 +793,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -916,6 +937,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3" : [
       "1d5b2c24c9fb46b333b668810869e7fb"
      ],
@@ -971,6 +995,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -985,6 +1010,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -1001,6 +1027,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -1018,6 +1045,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -1228,6 +1256,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -1242,6 +1271,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -1258,6 +1288,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -1275,6 +1306,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -1399,6 +1431,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -1413,6 +1446,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -1429,6 +1463,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -1446,6 +1481,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -1557,6 +1593,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3s" : [
       "ac4776ae2f7042ea107581e2be63ffa1"
      ],
@@ -1596,6 +1635,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -1610,6 +1650,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -1626,6 +1667,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -1643,6 +1685,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -1789,6 +1832,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3" : [
       "1d5b2c24c9fb46b333b668810869e7fb"
      ],
@@ -1844,6 +1890,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -1858,6 +1905,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -1874,6 +1922,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -1891,6 +1940,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -2009,6 +2059,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3" : [
       "1d5b2c24c9fb46b333b668810869e7fb"
      ],
@@ -2064,6 +2117,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -2078,6 +2132,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -2146,6 +2201,7 @@
       "issuerCN" : [
        "google internet authority g2"
       ],
+      "issuerDN" : "CN=Google Internet Authority G2,O=Google Inc,C=US",
       "issuerON" : [
        "Google Inc"
       ],
@@ -2163,6 +2219,7 @@
       "subjectCN" : [
        "*.google.com"
       ],
+      "subjectDN" : "CN=*.google.com,O=Google Inc,L=Mountain View,ST=California,C=US",
       "subjectON" : [
        "Google Inc"
       ],
@@ -2284,6 +2341,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -2298,6 +2356,7 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
@@ -2314,6 +2373,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -2331,6 +2391,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -2449,6 +2510,7 @@
       "issuerCN" : [
        "molochftw"
       ],
+      "issuerDN" : "CN=molochftw",
       "ja4x" : "7022c563de38_7022c563de38_795797892f9c",
       "ja4x_r" : "550403_550403_551d0e,551d23,551d13",
       "keyLength" : 1024,
@@ -2463,12 +2525,97 @@
       "subjectCN" : [
        "molochftw"
       ],
+      "subjectDN" : "CN=molochftw",
       "validDays" : 30,
       "validSeconds" : 2592000,
       "version" : 3
+     },
+     {
+      "alt" : [
+       "*.google.com",
+       "*.android.com",
+       "*.appengine.google.com",
+       "*.cloud.google.com",
+       "*.google-analytics.com",
+       "*.google.ca",
+       "*.google.cl",
+       "*.google.co.in",
+       "*.google.co.jp",
+       "*.google.co.uk",
+       "*.google.com.ar",
+       "*.google.com.au",
+       "*.google.com.br",
+       "*.google.com.co",
+       "*.google.com.mx",
+       "*.google.com.tr",
+       "*.google.com.vn",
+       "*.google.de",
+       "*.google.es",
+       "*.google.fr",
+       "*.google.hu",
+       "*.google.it",
+       "*.google.nl",
+       "*.google.pl",
+       "*.google.pt",
+       "*.googleadapis.com",
+       "*.googleapis.cn",
+       "*.googlecommerce.com",
+       "*.googlevideo.com",
+       "*.gstatic.cn",
+       "*.gstatic.com",
+       "*.gvt1.com",
+       "*.gvt2.com",
+       "*.urchin.com",
+       "*.url.google.com",
+       "*.youtube-nocookie.com",
+       "*.youtube.com",
+       "*.youtubeeducation.com",
+       "*.ytimg.com",
+       "android.com",
+       "g.co",
+       "goo.gl",
+       "google-analytics.com",
+       "google.com",
+       "googlecommerce.com",
+       "urchin.com",
+       "youtu.be",
+       "youtube.com",
+       "youtubeeducation.com"
+      ],
+      "altCnt" : 49,
+      "exponent" : 65537,
+      "hash" : "0e:a3:27:7c:eb:7f:b2:8c:2b:5d:7d:d7:6b:e9:ba:1a:ec:0d:ff:91",
+      "issuerCN" : [
+       "google internet authority g2"
+      ],
+      "issuerDN" : "CN=Google Internet Authority G2,O=Google Inc,C=US",
+      "issuerON" : [
+       "Google Inc"
+      ],
+      "ja4x" : "a373a9f83c6b_2bab15409345_29378ef12ee8",
+      "ja4x_r" : "550406,55040a,550403_550406,550408,550407,55040a,550403_551d25,551d11,2b06010505070101,551d0e,551d13,551d23,551d20,551d1f",
+      "keyLength" : 2048,
+      "notAfter" : 1419292800000,
+      "notBefore" : 1411553285000,
+      "publicAlgorithm" : "rsaEncryption",
+      "remainingDays" : 0,
+      "remainingSeconds" : 0,
+      "serial" : "7a5b0bd895632f87",
+      "sha256" : "821256697c48a076a3c98f057453a6504ebfb7cfa6b2c6bb46fe85ec760043f1",
+      "signatureAlgorithm" : "sha1WithRSAEncryption",
+      "subjectCN" : [
+       "*.google.com"
+      ],
+      "subjectDN" : "CN=*.google.com,O=Google Inc,L=Mountain View,ST=California,C=US",
+      "subjectON" : [
+       "Google Inc"
+      ],
+      "validDays" : 89,
+      "validSeconds" : 7739515,
+      "version" : 3
      }
     ],
-    "certCnt" : 1,
+    "certCnt" : 2,
     "client" : {
      "bytes" : 2590
     },
@@ -2479,6 +2626,7 @@
       "issuerCN" : [
        "mo"
       ],
+      "issuerDN" : "C=CH,O=LO,CN=MO",
       "issuerON" : [
        "LO"
       ],
@@ -2496,6 +2644,7 @@
       "subjectCN" : [
        "mo"
       ],
+      "subjectDN" : "C=CH,O=LO,CN=MO",
       "subjectON" : [
        "LO"
       ],
@@ -2613,6 +2762,9 @@
       "TLS_RSA_WITH_AES_128_GCM_SHA256"
      ],
      "cipherCnt" : 1,
+     "handshake" : [
+      "full"
+     ],
      "ja3s" : [
       "ac4776ae2f7042ea107581e2be63ffa1"
      ],

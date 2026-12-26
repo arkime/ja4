@@ -160,6 +160,7 @@
       "issuerCN" : [
        "opcua-synthetic-client"
       ],
+      "issuerDN" : "CN=opcua-synthetic-client",
       "ja4x" : "7022c563de38_7022c563de38_000000000000",
       "ja4x_r" : "550403_550403_",
       "keyLength" : 1024,
@@ -174,6 +175,7 @@
       "subjectCN" : [
        "opcua-synthetic-client"
       ],
+      "subjectDN" : "CN=opcua-synthetic-client",
       "validDays" : 3653,
       "validSeconds" : 315619200,
       "version" : 3
@@ -487,6 +489,7 @@
       "issuerCN" : [
        "opcua-synthetic-a"
       ],
+      "issuerDN" : "CN=opcua-synthetic-A",
       "ja4x" : "7022c563de38_7022c563de38_000000000000",
       "ja4x_r" : "550403_550403_",
       "keyLength" : 1024,
@@ -501,6 +504,7 @@
       "subjectCN" : [
        "opcua-synthetic-a"
       ],
+      "subjectDN" : "CN=opcua-synthetic-A",
       "validDays" : 3653,
       "validSeconds" : 315619200,
       "version" : 3
