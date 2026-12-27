@@ -790,9 +790,12 @@ LOCAL uint32_t ja4plus_tls_process_server_hello(ArkimeSession_t *session, const 
     return 0;
 }
 /******************************************************************************/
-LOCAL void ja4plus_cert_process_rdn(BSB *bsb, BSB *out)
+LOCAL void ja4plus_cert_process_rdn(BSB *bsb, BSB *out, int depth)
 {
     uint32_t apc, atag, alen;
+
+    if (depth > 20) // same limit as parsers/certs.c, prevents stack overflow from deep nesting
+        return;
 
     while (BSB_REMAINING(*bsb) > 3) {
         uint8_t *value = arkime_parsers_asn_get_tlv(bsb, &apc, &atag, &alen);
@@ -803,7 +806,7 @@ LOCAL void ja4plus_cert_process_rdn(BSB *bsb, BSB *out)
         if (apc) {
             BSB tbsb;
             BSB_INIT(tbsb, value, alen);
-            ja4plus_cert_process_rdn(&tbsb, out);
+            ja4plus_cert_process_rdn(&tbsb, out, depth + 1);
         } else if (atag == 6 && alen >= 3) {
             for (uint32_t i = 0; i < alen; i++) {
                 BSB_EXPORT_ptr(*out, arkime_char_to_hexstr[value[i]], 2);
@@ -884,7 +887,7 @@ LOCAL uint32_t ja4plus_process_certificate_wInfo(ArkimeSession_t *session, const
     BSB_INIT(tbsb, value, alen);
 
     BSB_INIT(out, outbuf, sizeof(outbuf));
-    ja4plus_cert_process_rdn(&tbsb, &out);
+    ja4plus_cert_process_rdn(&tbsb, &out, 0);
     if (BSB_LENGTH(out) > 0)
         BSB_EXPORT_ptr(ja4x_rbsb, out.buf, BSB_LENGTH(out) - 1);
     BSB_EXPORT_u08(ja4x_rbsb, '_');
@@ -912,7 +915,7 @@ LOCAL uint32_t ja4plus_process_certificate_wInfo(ArkimeSession_t *session, const
     BSB_INIT(tbsb, value, alen);
 
     BSB_INIT(out, outbuf, sizeof(outbuf));
-    ja4plus_cert_process_rdn(&tbsb, &out);
+    ja4plus_cert_process_rdn(&tbsb, &out, 0);
     if (BSB_LENGTH(out) > 0)
         BSB_EXPORT_ptr(ja4x_rbsb, out.buf, BSB_LENGTH(out) - 1);
     BSB_EXPORT_u08(ja4x_rbsb, '_');
@@ -926,7 +929,7 @@ LOCAL uint32_t ja4plus_process_certificate_wInfo(ArkimeSession_t *session, const
 
     /* extensions */
     BSB_INIT(out, outbuf, sizeof(outbuf));
-    ja4plus_cert_process_rdn(&bsb, &out);
+    ja4plus_cert_process_rdn(&bsb, &out, 0);
     if (BSB_LENGTH(out) > 0)
         BSB_EXPORT_ptr(ja4x_rbsb, out.buf, BSB_LENGTH(out) - 1);
     BSB_EXPORT_u08(ja4x_rbsb, 0);

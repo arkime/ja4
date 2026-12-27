@@ -7933,10 +7933,9 @@
     ],
     "srcTTLCnt" : 1,
     "tags" : [
-     "out-of-order-dst",
-     "out-of-order-src"
+     "tcp-out-of-window"
     ],
-    "tagsCnt" : 2,
+    "tagsCnt" : 1,
     "tcp" : {
      "ja4l" : "500_64_tcp",
      "ja4ls" : "499_64_tcp",

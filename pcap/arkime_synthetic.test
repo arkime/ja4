@@ -20654,28 +20654,25 @@
      "bytes" : 56
     },
     "destination" : {
-     "bytes" : 438,
+     "bytes" : 118,
      "ip" : "2001:db8:dc::200",
      "mac" : [
-      "02:aa:00:00:1c:01",
       "02:de:ad:be:ef:02"
      ],
-     "mac-cnt" : 2,
-     "packets" : 3,
+     "mac-cnt" : 1,
+     "packets" : 1,
      "port" : 547
     },
     "dhcp" : {
      "id" : [
-      "aabbcc",
       "abcdef"
      ],
-     "idCnt" : 2,
+     "idCnt" : 1,
      "ja4d6" : [
-      "rlayf0000nn_9-18_00",
       "rlayf0000nn_9_00",
       "rlayr0000nn_9_00"
      ],
-     "ja4d6Cnt" : 3,
+     "ja4d6Cnt" : 2,
      "type" : [
       "ADVERTISE",
       "RELAY_FORW",
@@ -20692,28 +20689,24 @@
     "fileId" : [],
     "firstPacket" : 1748736301000,
     "ipProtocol" : 17,
-    "lastPacket" : 1748736333250,
-    "length" : 32250,
+    "lastPacket" : 1748736302000,
+    "length" : 1000,
     "network" : {
-     "bytes" : 556,
-     "packets" : 4
+     "bytes" : 236,
+     "packets" : 2
     },
     "node" : "test",
     "packetLen" : [
      134,
-     134,
-     176,
-     176
+     134
     ],
     "packetPos" : [
      60707,
-     60841,
-     86579,
-     86755
+     60841
     ],
     "packetRange" : {
      "gte" : 1748736301000,
-     "lte" : 1748736333250
+     "lte" : 1748736302000
     },
     "protocol" : [
      "dhcpv6",
@@ -20725,16 +20718,15 @@
     ],
     "segmentCnt" : 1,
     "server" : {
-     "bytes" : 252
+     "bytes" : 56
     },
     "source" : {
      "bytes" : 118,
      "ip" : "2001:db8:dc::100",
      "mac" : [
-      "02:aa:00:00:1c:02",
       "02:de:ad:be:ef:01"
      ],
-     "mac-cnt" : 2,
+     "mac-cnt" : 1,
      "packets" : 1,
      "port" : 546
     },
@@ -20742,7 +20734,7 @@
      64
     ],
     "srcTTLCnt" : 1,
-    "totDataBytes" : 308
+    "totDataBytes" : 112
    },
    "header" : {
     "index" : {
@@ -25068,6 +25060,91 @@
     ],
     "srcTTLCnt" : 1,
     "totDataBytes" : 60
+   },
+   "header" : {
+    "index" : {
+     "_index" : "tests_sessions3-25m06"
+    }
+   }
+  },
+  {
+   "body" : {
+    "@timestamp" : "SET",
+    "client" : {
+     "bytes" : 196
+    },
+    "destination" : {
+     "bytes" : 0,
+     "ip" : "2001:db8::99",
+     "mac" : [
+      "02:aa:00:00:1c:02"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 0,
+     "port" : 547
+    },
+    "dhcp" : {
+     "id" : [
+      "aabbcc"
+     ],
+     "idCnt" : 1,
+     "ja4d6" : [
+      "rlayf0000nn_9-18_00"
+     ],
+     "ja4d6Cnt" : 1,
+     "type" : [
+      "RELAY_FORW",
+      "SOLICIT"
+     ],
+     "typeCnt" : 2
+    },
+    "ethertype" : 34525,
+    "fileId" : [],
+    "firstPacket" : 1748736333200,
+    "ipProtocol" : 17,
+    "lastPacket" : 1748736333250,
+    "length" : 50,
+    "network" : {
+     "bytes" : 320,
+     "packets" : 2
+    },
+    "node" : "test",
+    "packetLen" : [
+     176,
+     176
+    ],
+    "packetPos" : [
+     86579,
+     86755
+    ],
+    "packetRange" : {
+     "gte" : 1748736333200,
+     "lte" : 1748736333250
+    },
+    "protocol" : [
+     "dhcpv6",
+     "udp"
+    ],
+    "protocolCnt" : 2,
+    "segmentCnt" : 1,
+    "server" : {
+     "bytes" : 0
+    },
+    "source" : {
+     "bytes" : 320,
+     "ip" : "fe80::9:3",
+     "mac" : [
+      "02:aa:00:00:1c:01"
+     ],
+     "mac-cnt" : 1,
+     "packets" : 2,
+     "port" : 547
+    },
+    "srcTTL" : [
+     64
+    ],
+    "srcTTLCnt" : 1,
+    "totDataBytes" : 196
    },
    "header" : {
     "index" : {
@@ -41579,9 +41656,6 @@
      64
     ],
     "dstTTLCnt" : 1,
-    "encrypted" : [
-     "quic"
-    ],
     "ethertype" : 2048,
     "fileId" : [],
     "firstPacket" : 1748738077000,
@@ -41714,9 +41788,6 @@
      57
     ],
     "dstTTLCnt" : 1,
-    "encrypted" : [
-     "quic"
-    ],
     "ethertype" : 2048,
     "fileId" : [],
     "firstPacket" : 1748738078000,
