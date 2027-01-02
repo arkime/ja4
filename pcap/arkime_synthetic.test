@@ -68040,10 +68040,6 @@
       "rcpt@example.com"
      ],
      "dstCnt" : 1,
-     "header" : [
-      "subject"
-     ],
-     "headerCnt" : 1,
      "smtpHello" : [
       "client.example"
      ],
@@ -68051,11 +68047,7 @@
      "src" : [
       "big@example.com"
      ],
-     "srcCnt" : 1,
-     "subject" : [
-      "w"
-     ],
-     "subjectCnt" : 1
+     "srcCnt" : 1
     },
     "ethertype" : 2048,
     "fileId" : [],
@@ -68140,6 +68132,10 @@
      64
     ],
     "srcTTLCnt" : 1,
+    "tags" : [
+     "smtp:bad-bdat"
+    ],
+    "tagsCnt" : 1,
     "tcp" : {
      "ja4l" : "25000_64_25000",
      "ja4l-delta" : "1.0",
@@ -68235,7 +68231,7 @@
      ],
      "pollCnt" : 1,
      "precision" : [
-      2147483647
+      0
      ],
      "precisionCnt" : 1,
      "refId" : [
